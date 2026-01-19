@@ -1,0 +1,1900 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) - Carried over from main site -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6TWMNYYLGY"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-6TWMNYYLGY');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>SGN Smart Farming | Zero-Waste Integrated Systems</title>
+    <meta name="description"
+        content="SGN RoboWorks Smart Farming: A closed-loop integrated system. Biofloc, Hydroponics, IoT Automation, and Training Academy.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* --- SGN RoboWorks Base Styles --- */
+        :root {
+            --primary-color: #1a237e;
+            --secondary-color: #00bcd4;
+            --accent-color: #ff6f00;
+            --farming-green: #2e7d32;
+            --farming-dark: #1b5e20;
+            --farming-light: #e8f5e9;
+
+            --text-dark: #212121;
+            --text-light: #555555;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+            --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+            --max-width: 1200px;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+        }
+
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.25;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+        }
+
+        h2 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+        }
+
+        h3 {
+            font-size: clamp(1.25rem, 3vw, 1.75rem);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            font-size: clamp(0.95rem, 2vw, 1.05rem);
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: 0.3s ease;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        /* --- Header & Nav --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.98);
+            border-bottom: 1px solid #eee;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo span {
+            color: var(--farming-green);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+
+        .nav-links a:hover {
+            color: var(--farming-green);
+        }
+
+        /* Mobile Menu Toggle */
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            margin-top: 70px;
+            background: linear-gradient(135deg, var(--farming-green) 0%, var(--farming-dark) 100%);
+            color: var(--white);
+            padding: var(--spacing-lg) 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: var(--white);
+        }
+
+        .hero p {
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-badge {
+            background: var(--accent-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            border: 2px solid transparent;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--accent-color);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #ff8c00;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            border-color: var(--white);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--farming-green);
+        }
+
+        /* --- Sections --- */
+        section {
+            padding: 4rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-header h2 {
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 0.5rem auto 0;
+        }
+
+        /* --- Biology Matrix (Cycles) --- */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .cycle-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid #eee;
+        }
+
+        .cycle-header {
+            padding: 1.5rem;
+            text-align: center;
+            color: white;
+        }
+
+        .cycle-body {
+            padding: 1.5rem;
+        }
+
+        .cycle-item {
+            display: flex;
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+        }
+
+        .cycle-label {
+            font-weight: 700;
+            width: 80px;
+            flex-shrink: 0;
+        }
+
+        /* Cycle Colors */
+        .cycle-a .cycle-header {
+            background: #1976d2;
+        }
+
+        /* Blue for Commercial */
+        .cycle-b .cycle-header {
+            background: #7b1fa2;
+        }
+
+        /* Purple for Premium */
+        .cycle-c .cycle-header {
+            background: #388e3c;
+        }
+
+        /* Green for Veggie */
+
+        /* --- Structure Specs (Blueprint) --- */
+        .spec-container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #eee;
+            overflow: hidden;
+        }
+
+        .spec-row {
+            display: flex;
+            flex-direction: column;
+            border-bottom: 1px solid #eee;
+            padding: 1.5rem;
+        }
+
+        .spec-row:last-child {
+            border-bottom: none;
+        }
+
+        .spec-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .spec-details {
+            margin-bottom: 0.5rem;
+        }
+
+        .spec-purpose {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-style: italic;
+            background: var(--bg-light);
+            padding: 0.5rem;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        /* --- IoT Product Line --- */
+        .iot-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            border-top: 5px solid #ccc;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .iot-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .iot-price {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin: 1rem 0;
+        }
+
+        .iot-price span {
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: var(--text-light);
+        }
+
+        .iot-features li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .iot-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--farming-green);
+            font-weight: bold;
+        }
+
+        /* Tier Colors */
+        .tier-1 {
+            border-top-color: #607d8b;
+        }
+
+        .tier-2 {
+            border-top-color: var(--secondary-color);
+        }
+
+        .tier-3 {
+            border-top-color: var(--accent-color);
+        }
+
+        /* --- Academy Section --- */
+        .academy-section {
+            background: var(--bg-light);
+        }
+
+        .course-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            border-left: 5px solid var(--farming-green);
+        }
+
+        .course-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--farming-dark);
+        }
+
+        .course-target {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .module-list li {
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            padding-left: 1rem;
+            border-left: 2px solid #eee;
+        }
+
+        .course-outcome {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px dashed #ddd;
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        /* --- Micro-SaaS --- */
+        .saas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .saas-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #eee;
+        }
+
+        .saas-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .saas-model {
+            display: inline-block;
+            background: var(--farming-light);
+            color: var(--farming-green);
+            padding: 0.2rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        /* --- Calculator --- */
+        .calc-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            max-width: 600px;
+            margin: 0 auto;
+            border: 2px solid var(--farming-light);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .calc-result {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eee;
+            margin-top: 1.5rem;
+        }
+
+        .result-val {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--farming-green);
+            line-height: 1;
+        }
+
+        /* --- DPR Template --- */
+        .dpr-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #ddd;
+            font-family: monospace;
+            /* Typewriter look */
+        }
+
+        .dpr-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .dpr-row.total {
+            border-top: 2px solid #333;
+            border-bottom: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            padding-top: 1rem;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #111;
+            color: #aaa;
+            padding: 3rem 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--white);
+        }
+
+        /* --- MEDIA QUERIES (Responsiveness) --- */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            /* Mobile Menu implementation needed for full site */
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            section {
+                padding: 3rem 0;
+            }
+
+            /* Stack Spec Rows properly on mobile */
+            .spec-row {
+                padding: 1rem;
+            }
+
+            /* Calculator Adjustments */
+            .calc-box {
+                padding: 1.5rem;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .spec-row {
+                flex-direction: row;
+                align-items: baseline;
+            }
+
+            .spec-title {
+                width: 20%;
+                flex-shrink: 0;
+            }
+
+            .spec-details {
+                width: 45%;
+                padding-right: 1rem;
+            }
+
+            .spec-purpose {
+                width: 35%;
+            }
+        }
+
+        /* --- WHAT IS AQUAPONICS SECTION --- */
+        .what-is-section {
+            background: linear-gradient(to bottom, var(--white) 0%, var(--bg-light) 100%);
+            padding: 5rem 0;
+        }
+
+        .what-is-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .what-is-text h2 {
+            color: var(--farming-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .what-is-text p {
+            margin-bottom: 1.2rem;
+            line-height: 1.8;
+        }
+
+        .what-is-text p:last-of-type {
+            font-weight: 500;
+            color: var(--farming-dark);
+            background: linear-gradient(135deg, var(--farming-light) 0%, rgba(232, 245, 233, 0.3) 100%);
+            padding: 1.2rem;
+            border-left: 4px solid var(--farming-green);
+            border-radius: 8px;
+        }
+
+        /* --- WHAT IS AQUAPONICS - IMAGE GALLERY --- */
+        .what-is-gallery {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            background: linear-gradient(135deg, var(--farming-green), var(--farming-dark));
+            min-height: 400px;
+        }
+
+        .gallery-slides {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .gallery-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .gallery-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+
+        .gallery-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Gallery Navigation Dots */
+        .gallery-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 10;
+        }
+
+        .gallery-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid white;
+        }
+
+        .gallery-dot.active {
+            background: white;
+            transform: scale(1.2);
+        }
+
+        /* Gallery Arrow Navigation */
+        .gallery-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--farming-dark);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            font-size: 1.5rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .gallery-arrow:hover {
+            background: white;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .gallery-arrow.prev {
+            left: 15px;
+        }
+
+        .gallery-arrow.next {
+            right: 15px;
+        }
+
+        /* Image Caption Overlay */
+        .gallery-caption-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 55%;
+            background: linear-gradient(to top,
+                    rgba(0, 0, 0, 0.95),
+                    rgba(0, 0, 0, 0.5),
+                    transparent);
+            color: white;
+            padding: 2rem 1.5rem 1rem;
+            z-index: 5;
+        }
+
+        .gallery-caption-overlay h4 {
+            position: absolute;
+            bottom: 60px;
+            color: white;
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .gallery-caption-overlay p {
+            position: absolute;
+            bottom: 40px;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.85rem;
+            margin-bottom: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .gallery-slides {
+                height: 300px;
+            }
+
+            .what-is-gallery {
+                min-height: 300px;
+            }
+
+            .gallery-arrow {
+                width: 35px;
+                height: 35px;
+                font-size: 1.2rem;
+            }
+        }
+
+        .what-is-image {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            background: linear-gradient(135deg, var(--farming-green), var(--farming-dark));
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .what-is-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .what-is-image::before {
+            content: '🌱 Aquaponics System';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-align: center;
+            z-index: 1;
+        }
+
+        /* --- PROBLEM & SOLUTION --- */
+        .problem-solution {
+            background: var(--white);
+            position: relative;
+        }
+
+        .ps-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .ps-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            border-top: 5px solid #e53935;
+            transition: transform 0.3s ease;
+        }
+
+        .ps-card.solution {
+            border-top-color: var(--farming-green);
+            background: linear-gradient(135deg, rgba(46, 125, 50, 0.02) 0%, var(--white) 100%);
+        }
+
+        .ps-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .ps-card h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .ps-card h4 {
+            font-size: 1.1rem;
+            color: var(--farming-dark);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            padding-top: 1.5rem;
+            border-top: 2px dashed #e0e0e0;
+        }
+
+        .ps-list {
+            list-style: none;
+            margin-bottom: 0;
+        }
+
+        .ps-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .ps-card:not(.solution) .ps-list li::before {
+            content: '⚠';
+            position: absolute;
+            left: 0;
+            color: #e53935;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .ps-card.solution .ps-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--farming-green);
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        /* --- IMPACT STATS --- */
+        .impact-stats {
+            background: linear-gradient(135deg, var(--farming-green) 0%, var(--farming-dark) 100%);
+            padding: 4rem 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .stat-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: white;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- GALLERY SECTION --- */
+        .gallery-section {
+            background: var(--bg-light);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-image {
+            width: 100%;
+            height: 280px;
+            background: linear-gradient(135deg, var(--farming-green), var(--secondary-color));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover .gallery-image img {
+            transform: scale(1.05);
+        }
+
+        .gallery-image::before {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 3rem;
+            z-index: 1;
+        }
+
+        .gallery-caption {
+            padding: 1.5rem;
+        }
+
+        .gallery-caption h4 {
+            font-size: 1.2rem;
+            color: var(--farming-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .gallery-caption p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        /* --- TEAM SECTION --- */
+        .team-section {
+            background: var(--white);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+        }
+
+        .team-member {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-member::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--farming-green), var(--secondary-color));
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .team-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 15px;
+        }
+
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top; 
+        }
+
+        .team-photo span {
+            font-size: 3rem;
+            font-weight: 800;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .team-info {
+            width: 100%;
+        }
+
+        .team-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--farming-dark);
+            margin-bottom: 0.3rem;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .team-role {
+            font-size: 0.95rem;
+            color: var(--farming-green);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 1rem;
+        }
+
+        .team-bio {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        /* --- CONTACT SECTION --- */
+        .contact-section {
+            background: linear-gradient(to bottom, var(--bg-light) 0%, var(--white) 100%);
+            padding: 5rem 0;
+        }
+
+        .contact-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .form-embed {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid #eee;
+        }
+
+        .form-embed iframe {
+            border-radius: 12px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .form-embed a {
+            color: var(--farming-green);
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .form-embed a:hover {
+            color: var(--farming-dark);
+        }
+
+        /* --- RESPONSIVE ADJUSTMENTS --- */
+        @media (max-width: 768px) {
+            .what-is-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .what-is-image {
+                min-height: 300px;
+                order: -1;
+            }
+
+            .ps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-member {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">SGN <span>AgriTech</span></a>
+                <div class="nav-links">
+                    <a href="Index.html">← Back to Main Site</a>
+                    <a href="#matrix">Biology</a>
+                    <a href="#specs">Blueprint</a>
+                    <a href="#iot">Farm-Guard</a>
+                    <a href="#academy">Academy</a>
+                    <a href="#calc">Profit Calc</a>
+                </div>
+                <div class="mobile-menu-btn">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">Government Subsidy Eligible: Up to 60%</div>
+            <h1>Farm Smarter. Earn 3X More.<br>Waste Nothing.</h1>
+            <p>The India-tested Integrated Farming System. Turn fish waste into fertilizer. Turn sunlight into power.
+                Supported by PMMSY & PM-KUSUM.</p>
+            <div class="cta-buttons">
+                <a href="#calc" class="btn btn-primary">Calculate Profit</a>
+                <a href="#academy" class="btn btn-secondary">Join Academy</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT IS AQUAPONICS -->
+    <section id="about" class="what-is-section">
+        <div class="container">
+            <div class="what-is-content">
+                <div class="what-is-text">
+                    <h2>What is Aquaponics?</h2>
+                    <p>Aquaponics is a revolutionary sustainable farming method that combines aquaculture (fish farming)
+                        with hydroponics (soilless plant cultivation) in a symbiotic environment. Fish waste provides
+                        organic nutrients for plants, while plants naturally filter and purify the water for fish.</p>
+                    <p>Our edge-intelligent aquaponics platform integrates biofloc technology, aeroponics, seaweed
+                        bioreactors, and Azolla natural bio-filtration—all controlled by IoT sensors and Edge AI that
+                        predicts issues before they occur.</p>
+                    <p>This closed-loop system operates off-grid using solar power and GSM connectivity, making it
+                        accessible even in remote areas without internet dependency. We're not just farming—we're
+                        engineering the future of sustainable food production.</p>
+                    <p>At SGN RoboWorks, we specialize in delivering turnkey aquaponics solutions that empower farmers
+                        to achieve zero-waste integrated systems, maximizing yield while minimizing environmental
+                        impact.</p>
+                </div>
+
+                <!-- Multi-Image Gallery -->
+                <div class="what-is-gallery">
+                    <div class="gallery-slides">
+                        <!-- Slide 1 -->
+                        <div class="gallery-slide active">
+                            <img src="images/aeroponics.webp" alt="Aquaponics System Diagram">
+                            <div class="gallery-caption-overlay">
+                                <h4>Integrated System Design</h4>
+                                <p>Complete aquaponics ecosystem with biofloc and hydroponics</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="gallery-slide">
+                            <img src="images/nft.jpeg" alt="Commercial Aquaponics Setup">
+                            <div class="gallery-caption-overlay">
+                                <h4>Commercial Installation</h4>
+                                <p>10,000L capacity system with automated monitoring and control</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="gallery-slide">
+                            <img src="images/Aquaponics-with-tank.jpg" alt="Hydroponic Grow Beds">
+                            <div class="gallery-caption-overlay">
+                                <h4>Hydroponic Growing System</h4>
+                                <p>Nutrient-rich water from fish waste feeds organic vegetables</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4 -->
+                        <div class="gallery-slide">
+                            <img src="images/monitoring.jpg" alt="IoT Monitoring System">
+                            <div class="gallery-caption-overlay">
+                                <h4>AI-Powered Monitoring</h4>
+                                <p>Real-time sensors tracking pH, DO, temperature, and more</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Arrows -->
+                    <div class="gallery-arrow prev" onclick="changeSlide(-1)">‹</div>
+                    <div class="gallery-arrow next" onclick="changeSlide(1)">›</div>
+
+                    <!-- Navigation Dots -->
+                    <div class="gallery-dots">
+                        <span class="gallery-dot active" onclick="currentSlide(0)"></span>
+                        <span class="gallery-dot" onclick="currentSlide(1)"></span>
+                        <span class="gallery-dot" onclick="currentSlide(2)"></span>
+                        <span class="gallery-dot" onclick="currentSlide(3)"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEM & SOLUTION -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="section-header">
+                <h2>Solving Critical Agricultural Challenges</h2>
+                <p>Traditional farming faces unprecedented challenges. Our AI-powered platform delivers sustainable
+                    solutions.</p>
+            </div>
+            <div class="ps-grid">
+                <div class="ps-card">
+                    <h3>The Problem</h3>
+                    <ul class="ps-list">
+                        <li>Farmers depend on chemical fertilizers → soil damage, water pollution, health risks</li>
+                        <li>Aquaculture & biofloc face ammonia toxicity, DO crashes, 40–60% fish mortality</li>
+                        <li>Hydroponics relies on expensive synthetic NPK, not circular or sustainable</li>
+                        <li>Climate stress (heatwaves, water scarcity) makes farming high-risk & unstable</li>
+                        <li>Lack of real-time monitoring & predictive control → losses after failure, not before</li>
+                    </ul>
+                    <h4>Why It Matters</h4>
+                    <ul class="ps-list">
+                        <li>Direct impact on farmer health, income & food security</li>
+                        <li>Growing demand for safe, organic, traceable food</li>
+                        <li>Strong policy push for Natural Farming, Blue Economy, Climate-Smart Agri</li>
+                    </ul>
+                </div>
+                <div class="ps-card solution">
+                    <h3>Our Solution</h3>
+                    <ul class="ps-list">
+                        <li>Closed-loop AI-driven system integrating aquaponics, aeroponics, and seaweed bioreactors
+                        </li>
+                        <li>Zero synthetic fertilizers—natural NPK from algae and Azolla bio-filtration</li>
+                        <li>IoT + Edge AI predicts pH, DO, and ammonia issues before system failure occurs</li>
+                        <li>Off-grid solar + GSM operation with no internet dependency</li>
+                        <li>Real-time monitoring and predictive control prevents losses before they happen</li>
+                    </ul>
+                    <h4>Impact</h4>
+                    <ul class="ps-list">
+                        <li>90–95% water savings</li>
+                        <li>Zero synthetic fertilizers (natural NPK from algae/azolla)</li>
+                        <li>38% faster plant growth, 26% faster fish growth</li>
+                        <li>60% reduction in system failure events</li>
+                        <li>Multi-income: food + fertilizer + feed + carbon credits</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT STATS -->
+    <section class="impact-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">90-95%</div>
+                    <div class="stat-label">Water Savings</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">0%</div>
+                    <div class="stat-label">Synthetic Fertilizers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">38%</div>
+                    <div class="stat-label">Faster Plant Growth</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">26%</div>
+                    <div class="stat-label">Faster Fish Growth</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">60%</div>
+                    <div class="stat-label">Reduction in System Failures</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Systems in Action</h2>
+                <p>Professional biofloc and aquaponics installations transforming farming across India.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/Aquaponics-with-tank.jpg" alt="Biofloc System">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Biofloc Fish Tank</h4>
+                        <p>High-density biofloc system with automated aeration and real-time monitoring</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/nft.jpeg" alt="Aquaponics System">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Integrated Aquaponics Setup</h4>
+                        <p>Combining fish tanks with hydroponic grow beds for circular food production</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/aeroponics.webp" alt="Hydroponics System">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Aeroponics Integration</h4>
+                        <p>Soil-less plant cultivation using mist and nutrient-rich water from fish waste</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIOLOGY MATRIX (CYCLES) -->
+    <section id="matrix">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Biology Matrix</h2>
+                <p>Nature’s Algorithm. Don't guess—use these proven "Trios" for maximum chemical balance.</p>
+            </div>
+            <div class="grid-3">
+                <!-- Cycle A -->
+                <div class="cycle-card cycle-a">
+                    <div class="cycle-header">
+                        <h3>Cycle A: Commercial Cash</h3>
+                        <div style="font-size: 0.85rem; opacity: 0.9;">Best for Local Markets</div>
+                    </div>
+                    <div class="cycle-body">
+                        <div class="cycle-item"><span class="cycle-label">🐟 Fish:</span> GIFT Tilapia (Fast Growth)
+                        </div>
+                        <div class="cycle-item"><span class="cycle-label">🌿 Plant:</span> Spinach / Palak</div>
+                        <div class="cycle-item"><span class="cycle-label">🦠 Feed:</span> Duckweed</div>
+                        <div style="margin-top: 1rem; font-size: 0.85rem; color: #555;">
+                            <strong>⚡ Synergy:</strong> Tilapia produces high Ammonia; Spinach consumes it rapidly.
+                            Duckweed cuts feed cost by 30%.
+                        </div>
+                    </div>
+                </div>
+                <!-- Cycle B -->
+                <div class="cycle-card cycle-b">
+                    <div class="cycle-header">
+                        <h3>Cycle B: Premium Value</h3>
+                        <div style="font-size: 0.85rem; opacity: 0.9;">Best for Urban/Direct Sales</div>
+                    </div>
+                    <div class="cycle-body">
+                        <div class="cycle-item"><span class="cycle-label">🐟 Fish:</span> Murrel (Snakehead)</div>
+                        <div class="cycle-item"><span class="cycle-label">🌿 Plant:</span> Basil / Mint / Kale</div>
+                        <div class="cycle-item"><span class="cycle-label">🦠 Feed:</span> Azolla (Bio-feed)</div>
+                        <div style="margin-top: 1rem; font-size: 0.85rem; color: #555;">
+                            <strong>⚡ Synergy:</strong> Murrel requires cleaner water; Herbs act as filters. Azolla
+                            fixes nitrogen from air.
+                        </div>
+                    </div>
+                </div>
+                <!-- Cycle C -->
+                <div class="cycle-card cycle-c">
+                    <div class="cycle-header">
+                        <h3>Cycle C: Veggie Heavy</h3>
+                        <div style="font-size: 0.85rem; opacity: 0.9;">Best for Fruiting Crops</div>
+                    </div>
+                    <div class="cycle-body">
+                        <div class="cycle-item"><span class="cycle-label">🐟 Fish:</span> Common Carp / Koi</div>
+                        <div class="cycle-item"><span class="cycle-label">🌿 Plant:</span> Tomato / Chilli</div>
+                        <div class="cycle-item"><span class="cycle-label">🦠 Feed:</span> Spirulina</div>
+                        <div style="margin-top: 1rem; font-size: 0.85rem; color: #555;">
+                            <strong>⚡ Synergy:</strong> Carps provide heavy waste load for fruiting plants. Potassium
+                            supplements added.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STRUCTURE SPECS (BLUEPRINT) -->
+    <section id="specs" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Industrial Grade Blueprint</h2>
+                <p>Storm Proof. Built to Last. Specifications for a Standard 10,000L Commercial Unit.</p>
+            </div>
+            <div class="spec-container">
+                <div class="spec-row">
+                    <div class="spec-title">1. The Bio-Tank</div>
+                    <div class="spec-details">
+                        Material: 650 GSM Food Grade PVC Tarpaulin<br>
+                        Frame: GI Mesh (4mm thick)<br>
+                        Size: 4m Diameter x 1.2m Height
+                    </div>
+                    <div class="spec-purpose">Houses fish. Circular shape ensures self-cleaning.</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-title">2. The Polyhouse</div>
+                    <div class="spec-details">
+                        Structure: 2-inch GI Pipes (B-Class)<br>
+                        Cladding: 200 Micron UV-Stabilized Plastic<br>
+                        Sides: 40-mesh Insect Net
+                    </div>
+                    <div class="spec-purpose">Controls temp, prevents rain dilution & blocks pests.</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-title">3. Grow Beds</div>
+                    <div class="spec-details">
+                        Type: Media Beds (Gravel) or DWC Troughs<br>
+                        Material: FRP or HDPE<br>
+                        Depth: 12 inches (30 cm)
+                    </div>
+                    <div class="spec-purpose">Acts as Biological Filter converting Ammonia -> Nitrate.</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-title">4. Aeration</div>
+                    <div class="spec-details">
+                        Pump: Ring Blower (1 HP)<br>
+                        Distribution: Nano-bubble tubes (Aero-tube)<br>
+                        Backup: Solar/Inverter connected
+                    </div>
+                    <div class="spec-purpose">Provides Oxygen & keeps "Good Bacteria" alive.</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-title">5. Solids Filter</div>
+                    <div class="spec-details">
+                        Type: Radial Flow Settler (RFS)<br>
+                        Capacity: 200 Liters<br>
+                        Flow: Gravity-fed
+                    </div>
+                    <div class="spec-purpose">Removes solid waste to prevent root rot.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IOT PRODUCT LINE -->
+    <section id="iot">
+        <div class="container">
+            <div class="section-header">
+                <h2>"Farm-Guard" IoT Kits</h2>
+                <p>Hardware that never sleeps, so you can. Your farm in your pocket.</p>
+            </div>
+            <div class="grid-3">
+                <!-- Tier 1 -->
+                <div class="iot-card tier-1">
+                    <h3>Tier 1: The Watchman</h3>
+                    <p style="font-size: 0.9rem;">For Hobbyists & Small Farmers</p>
+                    <div class="iot-price">₹4,500<span> / kit</span></div>
+                    <ul class="iot-features">
+                        <li>Real-time Temp & pH Display</li>
+                        <li>Local LCD Screen</li>
+                        <li>AC Adapter Power</li>
+                        <li style="color: #666; text-decoration: line-through;">No Mobile Alerts</li>
+                    </ul>
+                </div>
+                <!-- Tier 2 -->
+                <div class="iot-card tier-2">
+                    <div
+                        style="position: absolute; top: 0; right: 0; background: var(--secondary-color); color: white; padding: 5px 10px; font-size: 0.8rem; font-weight: bold; border-bottom-left-radius: 8px;">
+                        POPULAR</div>
+                    <h3>Tier 2: The Manager</h3>
+                    <p style="font-size: 0.9rem;">For Commercial Units</p>
+                    <div class="iot-price">₹18,000<span> / kit</span></div>
+                    <ul class="iot-features">
+                        <li>Sensors: pH, Temp, Dissolved Oxygen</li>
+                        <li>WiFi + GSM (SMS Alerts)</li>
+                        <li><strong>Auto-Relay:</strong> Turns on backup aerator if O2 drops</li>
+                        <li>"Smart Farm" Mobile App Dashboard</li>
+                    </ul>
+                </div>
+                <!-- Tier 3 -->
+                <div class="iot-card tier-3">
+                    <h3>Tier 3: The Scientist</h3>
+                    <p style="font-size: 0.9rem;">For Institutions & Research</p>
+                    <div class="iot-price">₹65,000<span> / kit</span></div>
+                    <ul class="iot-features">
+                        <li>Industrial Sensors: pH, DO, Ammonia, TDS, Nitrate</li>
+                        <li><strong>AI Camera:</strong> Detects feeding activity</li>
+                        <li>Cloud Analytics & Disease Prediction</li>
+                        <li>Integrated Solar Panel & Battery</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACADEMY SECTION -->
+    <section id="academy" class="academy-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Modern Agri-Tech Academy</h2>
+                <p>"Don't Just Farm. Engineer Your Harvest." Practical certification courses.</p>
+            </div>
+            <div class="grid-3">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-title">1. "Zero-Soil" Masterclass</div>
+                    <div class="course-target">For Urban Farmers & Startups</div>
+                    <ul class="module-list">
+                        <li>NFT vs Deep Water Culture (DWC)</li>
+                        <li>Formulating Nutrients vs Organic Waste</li>
+                        <li>pH & EC balancing simplified</li>
+                    </ul>
+                    <div class="course-outcome">Outcome: Setup 100 sq.ft terrace farm.</div>
+                </div>
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-title">2. High-Density Biofloc</div>
+                    <div class="course-target">For Rural Entrepreneurs</div>
+                    <ul class="module-list">
+                        <li>Floc Preparation (C:N Ratio)</li>
+                        <li>Tank Prep & Aeration Dynamics</li>
+                        <li>Disease Management (Ammonia/Fungal)</li>
+                    </ul>
+                    <div class="course-outcome">Outcome: Harvest 500kg fish/tank.</div>
+                </div>
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-title">3. Integrated Organic</div>
+                    <div class="course-target">For 1+ Acre Land Owners</div>
+                    <ul class="module-list">
+                        <li>Integrating Poultry/Goats with Fish</li>
+                        <li>Black Soldier Fly (BSF) Larvae production</li>
+                        <li>Vermicompost & Azolla Cultivation</li>
+                    </ul>
+                    <div class="course-outcome">Outcome: Zero-input-cost circular farm.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MICRO-SAAS -->
+    <section id="saas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Services & Micro-SaaS</h2>
+                <p>Recurring value for you, lifetime support for them.</p>
+            </div>
+            <div class="saas-grid">
+                <div class="saas-card">
+                    <div class="saas-title">The "Tank Doctor"</div>
+                    <p style="font-size: 0.9rem;">On-call biologist video diagnosis for sick fish/water issues.</p>
+                    <div class="saas-model">₹999 / month</div>
+                </div>
+                <div class="saas-card">
+                    <div class="saas-title">B2B Harvest Connect</div>
+                    <p style="font-size: 0.9rem;">Listing on our Buyer Network (Hotels/Retail) 2 weeks pre-harvest.</p>
+                    <div class="saas-model">5% Commission</div>
+                </div>
+                <div class="saas-card">
+                    <div class="saas-title">"Rent-a-Lab"</div>
+                    <p style="font-size: 0.9rem;">Mail us water samples. We test Nitrite, Bacteria & email report.</p>
+                    <div class="saas-model">₹500 / sample</div>
+                </div>
+                <div class="saas-card">
+                    <div class="saas-title">Project DPR Writer</div>
+                    <p style="font-size: 0.9rem;">Custom Detailed Project Report for bank loans & subsidies.</p>
+                    <div class="saas-model">₹2,500 One-time</div>
+                </div>
+                <div class="saas-card">
+                    <div class="saas-title">Setup Supervision</div>
+                    <p style="font-size: 0.9rem;">Engineer onsite visit during construction to check quality.</p>
+                    <div class="saas-model">₹2,000 / visit</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI CALCULATOR -->
+    <section id="calc" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <h2>ROI Calculator</h2>
+                <p>Estimate earnings for a 6-month cycle based on standard Indian market rates.</p>
+            </div>
+            <div class="calc-box">
+                <div class="form-group">
+                    <label>Number of Tanks (10,000L)</label>
+                    <input type="number" id="tankCount" value="1" min="1">
+                </div>
+                <div class="form-group">
+                    <label>Fish Species</label>
+                    <select id="fishType">
+                        <option value="tilapia">GIFT Tilapia (₹120/kg)</option>
+                        <option value="murrel">Murrel (₹450/kg)</option>
+                        <option value="catfish">Catfish (₹400/kg)</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" style="width: 100%;" onclick="calculateProfit()">Calculate</button>
+                <div class="calc-result">
+                    <p
+                        style="margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">
+                        Estimated Net Profit (6 Months)</p>
+                    <div class="result-val">₹<span id="profitValue">0</span></div>
+                    <p style="font-size: 0.85rem; margin-top: 1rem;">*Approx Subsidy Savings: ₹<span
+                            id="subsidyValue">0</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DPR TEMPLATE -->
+    <section id="dpr">
+        <div class="container">
+            <div class="section-header">
+                <h2>DPR Template Reference</h2>
+                <p>Standard data structure for Bank Loan & PMMSY Subsidy Applications.</p>
+            </div>
+            <div class="dpr-box">
+                <div
+                    style="font-weight: bold; margin-bottom: 1rem; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">
+                    PROJECT: IoT-Enabled Integrated Aquaponics System (6-Tank Unit)</div>
+
+                <div style="color: var(--primary-color); font-weight: bold; margin: 1.5rem 0 0.5rem;">B. Capital Cost
+                    (Non-Recurring)</div>
+                <div class="dpr-row"><span>Civil Works (Tanks, Shed)</span><span>₹2,50,000</span></div>
+                <div class="dpr-row"><span>Plant & Machinery (Motors, IoT)</span><span>₹1,80,000</span></div>
+                <div class="dpr-row"><span>Grow Beds (Hydroponics)</span><span>₹1,20,000</span></div>
+                <div class="dpr-row"><span>Solar Power Setup</span><span>₹1,00,000</span></div>
+                <div class="dpr-row total"><span>TOTAL PROJECT COST</span><span>₹6,70,000</span></div>
+
+                <div style="color: var(--primary-color); font-weight: bold; margin: 1.5rem 0 0.5rem;">C. Operational
+                    Cost (6 Months)</div>
+                <div class="dpr-row"><span>Seed & Saplings</span><span>₹25,000</span></div>
+                <div class="dpr-row"><span>Feed (FCR 1.2)</span><span>₹90,000</span></div>
+                <div class="dpr-row"><span>Power & Maintenance</span><span>₹15,000</span></div>
+                <div class="dpr-row total"><span>TOTAL WORKING CAPITAL</span><span>₹1,70,000</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our Team</h2>
+                <p>We are not just building a farm—we are building India's next-generation, AI-driven green food
+                    infrastructure.</p>
+            </div>
+            <div class="team-grid">
+
+                <div class="team-member">
+                    <div class="team-photo">
+                        <img src="images/sk.jpeg" alt="Sarathkumar S K">
+                    </div>
+                    <div class="team-info">
+                        <div class="team-name">Sarathkumar S K</div>
+                        <div class="team-role">Managing Director</div>
+                        <div class="team-bio">Overseeing strategic direction and operations, ensuring the delivery of
+                            innovative aquaponics solutions that drive sustainable agriculture in India.</div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-photo">
+                        <img src="images/gokul.png" alt="Gokulnath N">
+                    </div>
+                    <div class="team-info">
+                        <div class="team-name">Gokulnath N</div>
+                        <div class="team-role">Co-Founder & Director</div>
+                        <div class="team-bio">Leading the development of AI-powered aquaponics systems with a focus on
+                            climate-resilient food production. Expert in robotics and IoT integration for agriculture.
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-photo">
+                        <img src="images/naveen.png" alt="Naveen NG">
+                    </div>
+                    <div class="team-info">
+                        <div class="team-name">Naveen NG</div>
+                        <div class="team-role">Co-Founder & Director</div>
+                        <div class="team-bio">Driving technological innovation and business development, focusing on
+                            scalable solutions for integrated farming systems.</div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-photo">
+                        <img src="images/harini.png" alt="Janaa Harini S">
+                    </div>
+                    <div class="team-info">
+                        <div class="team-name">Janaa Harini S</div>
+                        <div class="team-role">ML Engineer & Web Developer</div>
+                        <div class="team-bio">Developing machine learning models for predictive analytics in aquaponics
+                            and building web platforms for smart farming solutions.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p>Ready to transform your farming with our edge-intelligent aquaponics platform? Contact us for
+                        consultations, quotes, or to join our academy.</p>
+                </div>
+                <div class="form-embed">
+                    <iframe src="https://forms.gle/YeLShEqii85psWLn9" width="100%"
+                        height="600" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+                    <p style="text-align: center; margin-top: 1rem;"><a
+                            href="https://forms.gle/YeLShEqii85psWLn9" target="_blank">Open in new
+                            tab</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 SGN RoboWorks | Chennai, Tamil Nadu</p>
+            <div style="margin-top: 1rem;">
+                <a href="index.html">Main Website</a> •
+                <a href="#academy">Training</a> •
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function calculateProfit() {
+            const tankCount = parseFloat(document.getElementById('tankCount').value) || 0;
+            const fishType = document.getElementById('fishType').value;
+
+            // Constants per tank
+            const FISH_PER_TANK = 600;
+            const SURVIVAL = 0.9;
+            const COST_PER_CYCLE = 25000;
+            const VEG_REVENUE = 12000; // conservative est per tank
+
+            let weight = 0.5, price = 120;
+            if (fishType === 'murrel') { weight = 0.8; price = 450; }
+            if (fishType === 'catfish') { weight = 0.3; price = 400; }
+
+            const fishRev = (tankCount * FISH_PER_TANK * SURVIVAL) * weight * price;
+            const vegRev = tankCount * VEG_REVENUE;
+            const totalCost = tankCount * COST_PER_CYCLE;
+
+            const profit = (fishRev + vegRev) - totalCost;
+            const subsidy = (tankCount * 110000) * 0.4; // Approx 40% of capital
+
+            document.getElementById('profitValue').innerText = profit.toLocaleString('en-IN');
+            document.getElementById('subsidyValue').innerText = subsidy.toLocaleString('en-IN');
+        }
+        calculateProfit(); // Init
+
+        let currentSlideIndex = 0;
+        let autoSlideInterval;
+
+        function showSlide(index) {
+            const slides = document.querySelectorAll('.gallery-slide');
+            const dots = document.querySelectorAll('.gallery-dot');
+
+            if (index >= slides.length) {
+                currentSlideIndex = 0;
+            } else if (index < 0) {
+                currentSlideIndex = slides.length - 1;
+            } else {
+                currentSlideIndex = index;
+            }
+
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+
+            slides[currentSlideIndex].classList.add('active');
+            dots[currentSlideIndex].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            showSlide(currentSlideIndex + direction);
+            resetAutoSlide();
+        }
+
+        function currentSlide(index) {
+            showSlide(index);
+            resetAutoSlide();
+        }
+
+        function autoSlide() {
+            currentSlideIndex++;
+            showSlide(currentSlideIndex);
+        }
+
+        function resetAutoSlide() {
+            clearInterval(autoSlideInterval);
+            autoSlideInterval = setInterval(autoSlide, 4000);
+        }
+
+        // Initialize auto-slide on page load
+        document.addEventListener('DOMContentLoaded', function () {
+            showSlide(0);
+            autoSlideInterval = setInterval(autoSlide, 4000);
+        });
+    </script>
+</body>
+
+</html>
